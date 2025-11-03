@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langgraph
+deepagents
+langchain-groq
+google-generativeai
+streamlit
+google-genai
